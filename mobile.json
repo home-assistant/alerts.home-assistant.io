@@ -36,5 +36,24 @@
     "date": "2021-01-23T17:52:02Z",
     "url": "https://www.home-assistant.io/latest-security-alert",
     "message": "Your version of Home Assistant does not protect for a recently discovered second security vulnerability in custom components. Please view the details and update as soon as possible."
+  },
+  {
+    "android": {
+      "min": null,
+      "max": null
+    },
+    "ios": {
+      "min": null,
+      "max": null
+    },
+    "core": {
+      "min": null,
+      "max": "2026.12.1"
+    },
+    "id": "6333687b-dafa-40ad-a84a-ba22871c3706",
+    "admin_only": true,
+    "date": "2026-12-11T00:06:59Z",
+    "url": "https://alerts.home-assistant.io/alerts/orjson/",
+    "message": "Update Home Assistant Core to 2026.12.2 or later as soon as possible to address critical security vulnerabilities in orjson."
   }
 ]
